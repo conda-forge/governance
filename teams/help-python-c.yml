@@ -7,13 +7,16 @@ resources:
   teams:
     - conda-forge/help-python-c
   repos:
+    - conda-forge/staged-recipes
   other:
 links: []
 members:
+  carterbox:
   chrisburr:
   danielnachun:
   mariusvniekerk:
   mwcraig:
   synapticarbors:
+  traversaro:
   xhochy:
 emeritus:
