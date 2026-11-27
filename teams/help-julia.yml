@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: help-julia
+description: Reviewers and troubleshooters of julia feedstocks
+charter: dynamic-subteam
+details:
+resources:
+  teams:
+    - conda-forge/help-julia
+  repos:
+    - conda-forge/staged-recipes
+  other:
+membership:
+  eligible:
+    - core.yml
+    - staged-recipes.yml
+  on_outdated: warning
+links: []
+members:
+  mkitti:
+  ngam:
+emeritus:

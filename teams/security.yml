@@ -35,7 +35,7 @@ details: |
     including but not limited to its systems, credentials, keys, or service accounts.
 resources:
   teams:
-    - conda-forge/security
+    - conda-forge/systems
   repos:
     - conda-forge/security
   other:

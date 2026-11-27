@@ -1,4 +1,7 @@
 # Teams and repositories in GitHub that are intentionally not described by any team YAML.
 # Maps "org/name" to a short reason (or null).
 repos: {}
-teams: {}
+teams:
+  conda-forge/all-members: Literally all members of the org.
+  quansight-tos-accepted: remnants of the CPU CI server setup experiments
+  test-team-team: team for testing conda-smithy handling of separators (display name is Test.team-team)
