@@ -29,10 +29,13 @@ details: |
   - Engaging with the community to ensure the effectiveness of the documentation.
 resources:
   teams:
-    - conda-forge/docs
+    # - conda-forge/docs  # does not exist formally
   repos:
   other:
 links: []
 members:
-  jaimergp:
+  scopatz: https://github.com/conda-forge/conda-forge.github.io/pull/732
+  croth1: https://github.com/conda-forge/conda-forge.github.io/pull/732
+  loriab: https://github.com/conda-forge/conda-forge.github.io/pull/732
+  jaimergp: https://github.com/conda-forge/conda-forge.github.io/pull/1979
 emeritus:
