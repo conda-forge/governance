@@ -34,8 +34,8 @@ resources:
   other:
 links: []
 members:
-  scopatz: https://github.com/conda-forge/conda-forge.github.io/pull/732
   croth1: https://github.com/conda-forge/conda-forge.github.io/pull/732
-  loriab: https://github.com/conda-forge/conda-forge.github.io/pull/732
   jaimergp: https://github.com/conda-forge/conda-forge.github.io/pull/1979
+  loriab: https://github.com/conda-forge/conda-forge.github.io/pull/732
+  scopatz: https://github.com/conda-forge/conda-forge.github.io/pull/732
 emeritus:

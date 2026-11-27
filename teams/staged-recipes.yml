@@ -30,7 +30,7 @@ resources:
   other:
 links: []
 members:
-  183amir:
+  183amir: https://github.com/conda-forge/conda-forge.github.io/pull/738
   Anthchirp:
   BastianZim:
   beenje:
@@ -44,22 +44,22 @@ members:
   Hofer-Julian:
   isuruf:
   jakirkham:
-  johanneskoester:
+  johanneskoester: https://github.com/conda-forge/conda-forge.github.io/pull/738
   marcelotrevisani:
   mariusvniekerk:
   matthewfeickert:
   mfansler:
   msarahan:
   mwcraig:
-  nehaljwani:
+  nehaljwani: https://github.com/conda-forge/conda-forge.github.io/pull/1042
   npavlovikj:
   ocefpaf:
   patricksnape:
   pavelzw:
-  pmlandwehr:
+  pmlandwehr: https://github.com/conda-forge/conda-forge.github.io/pull/738
   saraedum:
   scopatz:
-  sodre:
+  sodre: https://github.com/conda-forge/conda-forge.github.io/pull/738
   SylvainCorlay:
   synapticarbors:
   tadeu:

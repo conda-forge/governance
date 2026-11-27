@@ -29,6 +29,6 @@ resources:
   other:
 links: []
 members:
-  marcelotrevisani:
-  ocefpaf:
+  marcelotrevisani: https://github.com/conda-forge/conda-forge.github.io/pull/1187
+  ocefpaf: https://github.com/conda-forge/conda-forge.github.io/pull/1187
 emeritus:

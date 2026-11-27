@@ -22,8 +22,8 @@ resources:
   other:
 links: []
 members:
-  hmaarrfk:
-  isuruf:
-  scopatz:
+  hmaarrfk: https://github.com/conda-forge/conda-forge.github.io/pull/922
+  isuruf: https://github.com/conda-forge/conda-forge.github.io/pull/922
+  scopatz: https://github.com/conda-forge/conda-forge.github.io/pull/922
   xhochy:
 emeritus:

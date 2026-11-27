@@ -40,6 +40,9 @@ resources:
     - conda-forge/security
   other:
 links: []
+membership:
+  eligible:
+    - core.yml
 members:
   beckermr:
   jaimergp:

@@ -27,7 +27,7 @@ resources:
   other:
 links: []
 members:
-  hmaarrfk:
-  mariusvniekerk:
+  hmaarrfk: https://github.com/conda-forge/conda-forge.github.io/pull/696
+  mariusvniekerk: https://github.com/conda-forge/conda-forge.github.io/pull/696
   xhochy:
 emeritus:

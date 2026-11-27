@@ -9,6 +9,10 @@ resources:
   repos:
     - conda-forge/staged-recipes
   other:
+membership:
+  eligible:
+    - core.yml
+    - staged-recipes.yml
 links: []
 members:
   carterbox:

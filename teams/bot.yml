@@ -50,10 +50,12 @@ resources:
   other:
 links: []
 members:
-  beckermr:
+  beckermr: https://github.com/conda-forge/conda-forge.github.io/pull/944
 emeritus:
-  chrisburr:
+  chrisburr: 
   isuruf:
-  mariusvniekerk:
-  ocefpaf:
-  soapy1:
+  mariusvniekerk: https://github.com/conda-forge/conda-forge.github.io/pull/627
+  ocefpaf: https://github.com/conda-forge/conda-forge.github.io/pull/627
+  soapy1: https://github.com/conda-forge/conda-forge.github.io/pull/944
+  scopatz: https://github.com/conda-forge/conda-forge.github.io/pull/627
+  msarahan: https://github.com/conda-forge/conda-forge.github.io/pull/627

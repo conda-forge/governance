@@ -10,6 +10,10 @@ resources:
     - conda-forge/cdt-builds
     - conda-forge/staged-recipes
   other:
+membership:
+  eligible:
+    - core.yml
+    - staged-recipes.yml
 links: []
 members:
   scopatz:
