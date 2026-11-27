@@ -37,6 +37,7 @@ resources:
   teams:
     - conda-forge/security
   repos:
+    - conda-forge/security
   other:
 links: []
 members:
