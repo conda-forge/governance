@@ -7,6 +7,7 @@ resources:
   teams:
     - conda-forge/help-python
   repos:
+    - conda-forge/staged-recipes
   other:
 links: []
 members:
