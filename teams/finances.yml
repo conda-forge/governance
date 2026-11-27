@@ -29,7 +29,7 @@ details: |
     via the method specified by the conda-forge governance document.
 resources:
   teams:
-    - conda-forge/finances
+    # - conda-forge/finances  # Does not exist as a GH team!
   repos:
   other:
 links: []
