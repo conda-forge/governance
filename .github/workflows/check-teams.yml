@@ -7,6 +7,10 @@ on:
   pull_request:
     branches:
       - main
+    paths:
+      - teams/**/*.yml
+      - teams/**/*.yaml
+      - .github/workflows/check-teams.yml
   schedule:
     - cron: "15 4 * * 1"  # Early monday
   workflow_dispatch:
@@ -25,11 +29,13 @@ jobs:
   check-teams:
     name: Check teams
     runs-on: ubuntu-latest
-    # PRs from forks don't get the app credentials. Their changes are
-    # still checked on the push to main and in the weekly scheduled run.
-    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     environment: teams-audit
     steps:
+      - name: Check PR comes from branch
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository
+        run: |
+          echo "::error::Pull Requests from forks are not allowed. Please submit your PR from a branch. If you don't have permissions, check with a member of @conda-forge/core."
+          exit 1
       - uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
         id: app-token
         with:
