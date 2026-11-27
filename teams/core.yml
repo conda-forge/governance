@@ -1,0 +1,181 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: core
+description: The conda-forge core team
+charter: council
+details: See the [Teams & Roles](https://github.com/conda-forge/governance#teams-roles) section of the governance document.
+resources:
+  teams:
+    - conda-forge/core
+  repos:
+  other:
+links: []
+members:
+  baszalmstra:
+    full_name: Bas Zalmstra
+    email: cf.animosity931@passmail.net
+    funder:
+    pronouns:
+    decision:
+  beckermr:
+    full_name: Matthew R. Becker
+    email: becker.mr@gmail.com
+    funder:
+    pronouns:
+    decision:
+  bgruening:
+    full_name: Björn Grüning
+    email: bjoern.gruening@gmail.com
+    funder:
+    pronouns:
+    decision:
+  carterbox:
+    full_name: Daniel J. Ching
+    email: dching@nvidia.com
+    funder:
+    pronouns:
+    decision:
+  chenghlee:
+    full_name: Cheng H. Lee
+    email: clee@anaconda.com
+    funder:
+    pronouns:
+    decision:
+  chrisburr:
+    full_name: Chris Burr
+    email: christopher.burr@cern.ch
+    funder:
+    pronouns:
+    decision:
+  danielnachun:
+    full_name: Daniel Nachun
+    email: daniel.nachun@gmail.com
+    funder:
+    pronouns:
+    decision:
+  dopplershift:
+    full_name: Ryan May
+    email: rmay@ucar.edu
+    funder:
+    pronouns:
+    decision:
+  h-vetinari:
+    full_name: Axel Obermeier
+    email: h.vetinari@gmx.com
+    funder:
+    pronouns:
+    decision:
+  hmaarrfk:
+    full_name: Mark Harfouche
+    email: mark.harfouche@gmail.com
+    funder:
+    pronouns:
+    decision:
+  isuruf:
+    full_name: Isuru Fernando
+    email: isuruf@gmail.com
+    funder:
+    pronouns:
+    decision:
+  jaimergp:
+    full_name: Jaime Rodríguez-Guerra
+    email: jrodriguez@quansight.com
+    funder:
+    pronouns:
+    decision:
+  jakirkham:
+    full_name: John Kirkham
+    email: jkirkham@nvidia.com
+    funder:
+    pronouns:
+    decision:
+  jezdez:
+    full_name: Jannis Leidel
+    email: jleidel@anaconda.com
+    funder:
+    pronouns:
+    decision:
+  kkraus14:
+    full_name: Keith Kraus
+    email: keith.j.kraus@gmail.com
+    funder:
+    pronouns:
+    decision:
+  loriab:
+    full_name: Lori A. Burns
+    email: lori.burns@gmail.com
+    funder:
+    pronouns:
+    decision:
+  mariusvniekerk:
+    full_name: Marius van Niekerk
+    email: marius.v.niekerk@gmail.com
+    funder:
+    pronouns:
+    decision:
+  mgorny:
+    full_name: Michał Górny
+    email: mgorny@quansight.com
+    funder:
+    pronouns:
+    decision:
+  minrk:
+    full_name: Min Ragan-Kelley
+    email: benjaminrk@gmail.com
+    funder:
+    pronouns:
+    decision:
+  mwcraig:
+    full_name: Matt Craig
+    email: mattwcraig@gmail.com
+    funder:
+    pronouns:
+    decision:
+  ocefpaf:
+    full_name: Filipe Pires Alvarenga Fernandes
+    email: ocefpaf@gmail.com
+    funder:
+    pronouns:
+    decision:
+  soapy1:
+    full_name: Sophia Castellarin
+    email: scastellarin@quansight.com
+    funder:
+    pronouns:
+    decision:
+  sodre:
+    full_name: Patrick Sodré
+    email: psodre@gmail.com
+    funder:
+    pronouns:
+    decision:
+  SylvainCorlay:
+    full_name: Sylvain Corlay
+    email: sylvain.corlay@gmail.com
+    funder:
+    pronouns:
+    decision:
+  synapticarbors:
+    full_name: Joshua Adelman
+    email: joshua.adelman@gmail.com
+    funder:
+    pronouns:
+    decision:
+  trallard:
+    full_name: Tania Allard
+    email: taniar.allard@gmail.com
+    funder:
+    pronouns:
+    decision:
+  wolfv:
+    full_name: Wolf Vollprecht
+    email: w.vollprecht@gmail.com
+    funder:
+    pronouns:
+    decision:
+  xhochy:
+    full_name: Uwe L. Korn
+    email: mail@uwekorn.com
+    funder:
+    pronouns:
+    decision:
+emeritus:  # Tracked separately in ./emeritus-core.yml

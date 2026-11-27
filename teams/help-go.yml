@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: help-go
+description: Reviewers and troubleshooters of Go feedstocks
+charter: dynamic-subteam
+details:
+resources:
+  teams:
+    - conda-forge/help-go
+  repos:
+  other:
+links: []
+members:
+  danielnachun:
+  sodre:
+  xhochy:
+emeritus:

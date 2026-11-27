@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: help-c-cpp
+description: Reviewers and troubleshooters of C and C++ feedstocks
+charter: dynamic-subteam
+details:
+resources:
+  teams:
+    - conda-forge/help-c-cpp
+  repos:
+  other:
+links: []
+members:
+  danielnachun:
+  marcelotrevisani:
+  saraedum:
+  SylvainCorlay:
+  xhochy:
+emeritus:

@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: miniforge
+description: Develop and manage miniforge installers for conda-forge
+charter: dynamic-subteam
+details: |
+  # Miniforge Sub-Team
+
+  ## Role
+
+  Develop and manage miniforge installers for conda-forge
+
+  ## Responsibility
+
+  This sub-team is broadly responsible for developing, maintaining and releasing
+  miniforge installers.
+resources:
+  teams:
+    - conda-forge/miniforge
+  repos:
+  other:
+links: []
+members:
+  hmaarrfk:
+  isuruf:
+  xhochy:
+emeritus:

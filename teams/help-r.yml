@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: help-r
+description: Reviewers and troubleshooters of R feedstocks
+charter: dynamic-subteam
+details:
+resources:
+  teams:
+    - conda-forge/help-r
+  repos:
+  other:
+links: []
+members:
+  bgruening:
+  cbrueffer:
+  daler:
+  danielnachun:
+  dbast:
+  johanneskoester:
+  mfansler:
+emeritus:

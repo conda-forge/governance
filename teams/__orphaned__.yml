@@ -1,0 +1,4 @@
+# Teams and repositories in GitHub that are intentionally not described by any team YAML.
+# Maps "org/name" to a short reason (or null).
+repos: {}
+teams: {}

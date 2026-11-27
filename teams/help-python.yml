@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: help-python
+description: Reviewers and troubleshooters of pure Python feedstocks
+charter: dynamic-subteam
+details:
+resources:
+  teams:
+    - conda-forge/help-python
+  repos:
+  other:
+links: []
+members:
+  BastianZim:
+  beenje:
+  chrisburr:
+  danielnachun:
+  dopplershift:
+  isuruf:
+  marcelotrevisani:
+  mariusvniekerk:
+  mwcraig:
+  ocefpaf:
+  saraedum:
+  synapticarbors:
+emeritus:

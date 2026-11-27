@@ -1,0 +1,85 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: emeritus-core
+description: Emeritus members of the conda-forge core team
+charter: council
+details: See the [Teams & Roles](https://github.com/conda-forge/governance#teams-roles) section of the governance document.
+resources:
+  teams:
+    - conda-forge/emeritus-core
+  repos:
+  other:
+links: []
+members:
+  cj-wright:
+    full_name: Christopher J. 'CJ' Wright
+    email: cjwright4242@gmail.com
+    funder:
+    pronouns:
+    decision:
+  djsutherland:
+    full_name: Danica J. Sutherland
+    email: djs@djsutherland.ml
+    funder:
+    pronouns:
+    decision:
+  ericdill:
+    full_name: Eric Dill
+    email: mail@ericdill.dev
+    funder:
+    pronouns:
+    decision:
+  jjhelmus:
+    full_name: Jonathan J. Helmus
+    email: jjhelmus@gmail.com
+    funder:
+    pronouns:
+    decision:
+  marcelotrevisani:
+    full_name: Marcelo Duarte Trevisani
+    email: marceloduartetrevisani@gmail.com
+    funder:
+    pronouns:
+    decision:
+  mbargull:
+    full_name: Marcel Bargull
+    email: marcel.bargull@udo.edu
+    funder:
+    pronouns:
+    decision:
+  msarahan:
+    full_name: Michael Sarahan
+    email: msarahan@gmail.com
+    funder:
+    pronouns:
+    decision:
+  patricksnape:
+    full_name: Patrick Snape
+    email: patricksnape@gmail.com
+    funder:
+    pronouns:
+    decision:
+  pelson:
+    full_name: Phil Elson
+    email: pelson.pub@gmail.com
+    funder:
+    pronouns:
+    decision:
+  pkgw:
+    full_name: Peter K. G. Williams
+    email: peter@newton.cx
+    funder:
+    pronouns:
+    decision:
+  scopatz:
+    full_name: Anthony Scopatz
+    email: scopatz@gmail.com
+    funder:
+    pronouns:
+    decision:
+  viniciusdc:
+    full_name: Vinicius Douglas Cerutti
+    email: vinicius.douglas.cerutti9@gmail.com
+    funder:
+    pronouns:
+    decision:
+emeritus:

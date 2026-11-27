@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: help-java
+description: Reviewers and troubleshooters of Java feedstocks
+charter: dynamic-subteam
+details:
+resources:
+  teams:
+    - conda-forge/help-java
+  repos:
+  other:
+links: []
+members:
+  danielnachun:
+  mariusvniekerk:
+  xhochy:
+emeritus:

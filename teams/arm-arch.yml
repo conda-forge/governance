@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: arm-arch
+description: Develop and manage ARM architecture support for conda-forge.
+charter: dynamic-subteam
+details: |
+  # ARM Sub-Team
+
+  ## Role
+
+  Develop and manage ARM architecture support for conda-forge.
+
+  ## Responsibility
+
+  This sub-team is broadly responsible for enabling the ARM architecture.
+  This includes updates and enabling features to:
+
+  - staged-recipes
+  - CI interfaces
+  - conda-smithy
+  - Docker containers
+
+  And other parts of the conda-forge ecosystem.
+resources:
+  teams:
+    - conda-forge/arm-arch
+  repos:
+  other:
+links: []
+members:
+  hmaarrfk:
+  mariusvniekerk:
+  xhochy:
+emeritus:

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: help-perl
+description: Reviewers and troubleshooters of Perl feedstocks
+charter: dynamic-subteam
+details:
+resources:
+  teams:
+    - conda-forge/help-perl
+  repos:
+  other:
+links: []
+members:
+  danielnachun:
+emeritus:

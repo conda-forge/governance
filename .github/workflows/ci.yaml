@@ -15,14 +15,38 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.sha }}
   cancel-in-progress: true
 
+permissions: {}
+
+env:
+  # TODO: Point to main (or a commit) once https://github.com/conda/governance/pull/484 is merged.
+  TEAMS_SCHEMA: https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+
 jobs:
   check-teams:
     name: Check teams
     runs-on: ubuntu-latest
-
+    # PRs from forks don't get the app credentials. Their changes are
+    # still checked on the push to main and in the weekly scheduled run.
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    environment: teams-audit
     steps:
+      - uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
+        id: app-token
+        with:
+          client-id: ${{ vars.CONDA_FORGE_GOVERNANCE_AUDIT_CLIENT_ID }}
+          private-key: ${{ secrets.CONDA_FORGE_GOVERNANCE_AUDIT_PRIVATE_KEY }}
+          owner: conda-forge # zizmor: ignore[github-app] auditing every team is the point
+          permission-administration: read
+          permission-members: read
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
-      - uses: astral-sh/setup-uv@bd01e18f51369d5a26f1651c3cb451d3417e3bba # v6.3.1
-      - run: uv run scripts/check_teams.py
-        env:
-          GITHUB_TOKEN: ${{ secrets.READ_ORG_ADMIN_TOKEN }}
+        with:
+          persist-credentials: false
+      # TODO: Pin to a commit once https://github.com/conda/governance/pull/484 is merged.
+      - uses: conda/governance/.github/actions/check-teams@paramterize-orgs # zizmor: ignore[unpinned-uses]
+        with:
+          organizations: conda-forge
+          # The org-wide checks are skipped: conda-forge has one team and one repo
+          # per feedstock, so they can't be described here (or audited within rate limits).
+          exclude-checks: all-teams-described,all-repos-described,direct-access
+          tokens-per-organization: |
+            {"conda-forge": "${{ steps.app-token.outputs.token }}"}
