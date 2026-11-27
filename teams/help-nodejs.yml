@@ -1,12 +1,13 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
 name: help-nodejs
-description: Reviewers and troubleshooters of nodejs feedstocks
+description: reviewers and troubleshooters of nodejs feedstocks
 charter: dynamic-subteam
 details:
 resources:
   teams:
     - conda-forge/help-nodejs
   repos:
+    - conda-forge/staged-recipes
   other:
 links: []
 members:
