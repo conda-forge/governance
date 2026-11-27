@@ -7,9 +7,12 @@ resources:
   teams:
     - conda-forge/help-rust
   repos:
+    - conda-forge/staged-recipes
   other:
 links: []
 members:
   danielnachun:
+  Hofer-Julian:
+  pavelzw:
   xhochy:
 emeritus:
