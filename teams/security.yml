@@ -37,6 +37,10 @@ resources:
   teams:
     - conda-forge/systems
   repos:
+    - conda-forge/channel-notices
+    - conda-forge/conda-forge-feedstock-ops
+    - conda-forge/conda-forge-metadata
+    - conda-forge/infrastructure
     - conda-forge/security
   other:
 links: []

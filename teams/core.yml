@@ -7,13 +7,13 @@ resources:
   teams:
     - conda-forge/core
   repos:
+    - conda-forge/.cirun
     - conda-forge/.github
     - conda-forge/admin-migrations
     - conda-forge/admin-requests
-    - conda-forge/blog
+    - conda-forge/by-the-numbers
     - conda-forge/cfep
     - conda-forge/conda-forge-ci-setup-feedstock
-    - conda-forge/conda-forge-maintenance
     - conda-forge/conda-forge-pinning-feedstock
     - conda-forge/conda-forge-repodata-patches-feedstock
     - conda-forge/conda-forge-status-monitor
@@ -25,6 +25,9 @@ resources:
     - conda-forge/docker-images
     - conda-forge/feedstock-outputs
     - conda-forge/feedstock-tokens
+    - conda-forge/governance
+    - conda-forge/marketing
+    - conda-forge/msys2-recipes
     - conda-forge/rattler-build-conda-compat
     - conda-forge/security
     - conda-forge/staged-recipes

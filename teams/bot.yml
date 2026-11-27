@@ -40,6 +40,8 @@ resources:
   teams:
     - conda-forge/bot
   repos:
+    - conda-forge/cf-autotick-bot-test-package
+    - conda-forge/cf-autotick-bot-test-package-feedstock
     - conda-forge/conda-forge-bot
     - conda-forge/conda-forge-bot-data
     - conda-forge/conda-forge-bot-data-migrators
@@ -47,6 +49,8 @@ resources:
     - conda-forge/conda-forge-bot-data-pr_json
     - conda-forge/conda-forge-bot-data-version_pr_info
     - conda-forge/conda-forge-bot-data-versions
+    - conda-forge/feedstocks
+    - conda-forge/release
   other:
 links: []
 members:

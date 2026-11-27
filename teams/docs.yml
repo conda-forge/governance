@@ -33,6 +33,8 @@ resources:
     - conda-forge/conda-forge-github-io
   repos:
     - conda-forge/conda-forge.github.io
+    - conda-forge/conda-forge-paper
+    - conda-forge/conda-forge-status-monitor
   other:
 links: []
 members:
