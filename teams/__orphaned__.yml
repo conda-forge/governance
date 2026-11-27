@@ -3,5 +3,5 @@
 repos: {}
 teams:
   conda-forge/all-members: Literally all members of the org.
-  quansight-tos-accepted: remnants of the CPU CI server setup experiments
-  test-team-team: team for testing conda-smithy handling of separators (display name is Test.team-team)
+  conda-forge/quansight-tos-accepted: remnants of the CPU CI server setup experiments
+  conda-forge/test-team-team: team for testing conda-smithy handling of separators (display name is Test.team-team)

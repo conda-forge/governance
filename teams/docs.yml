@@ -29,8 +29,10 @@ details: |
   - Engaging with the community to ensure the effectiveness of the documentation.
 resources:
   teams:
-    # - conda-forge/docs  # does not exist formally
+    - conda-forge/conda-forge-docs
+    - conda-forge/conda-forge-github-io
   repos:
+    - conda-forge/conda-forge.github.io
   other:
 links: []
 members:
