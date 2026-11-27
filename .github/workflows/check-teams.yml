@@ -53,6 +53,6 @@ jobs:
           organizations: conda-forge
           # The org-wide checks are skipped: conda-forge has one team and one repo
           # per feedstock, so they can't be described here (or audited within rate limits).
-          exclude-checks: all-teams-described,all-repos-described,direct-access
+          exclude-checks: all-teams-described,all-repos-described,team-details
           tokens-per-organization: |
             {"conda-forge": "${{ steps.app-token.outputs.token }}"}
