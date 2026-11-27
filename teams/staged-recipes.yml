@@ -26,6 +26,7 @@ resources:
   teams:
     - conda-forge/staged-recipes
   repos:
+    - conda-forge/staged-recipes
   other:
 links: []
 members:
