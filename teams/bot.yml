@@ -40,13 +40,20 @@ resources:
   teams:
     - conda-forge/bot
   repos:
+    - conda-forge/conda-forge-bot
+    - conda-forge/conda-forge-bot-data
+    - conda-forge/conda-forge-bot-data-migrators
+    - conda-forge/conda-forge-bot-data-pr_info
+    - conda-forge/conda-forge-bot-data-pr_json
+    - conda-forge/conda-forge-bot-data-version_pr_info
+    - conda-forge/conda-forge-bot-data-versions
   other:
 links: []
 members:
   beckermr:
+emeritus:
   chrisburr:
   isuruf:
   mariusvniekerk:
   ocefpaf:
   soapy1:
-emeritus:
