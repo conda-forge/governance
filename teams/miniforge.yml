@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
 name: miniforge
-description: DTeam that maintains the miniforge installers
+description: Team that maintains the miniforge installers
 charter: dynamic-subteam
 details: |
   # Miniforge Sub-Team
