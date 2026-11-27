@@ -24,7 +24,7 @@ details: |
   - run programs to maintain and grow the community's diversity and inclusiveness
 resources:
   teams:
-    - conda-forge/dei
+    # - conda-forge/dei  # does not exist in gh
   repos:
   other:
 links: []
