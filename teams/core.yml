@@ -7,6 +7,28 @@ resources:
   teams:
     - conda-forge/core
   repos:
+    - conda-forge/.github
+    - conda-forge/admin-migrations
+    - conda-forge/admin-requests
+    - conda-forge/blog
+    - conda-forge/cfep
+    - conda-forge/conda-forge-ci-setup-feedstock
+    - conda-forge/conda-forge-maintenance
+    - conda-forge/conda-forge-pinning-feedstock
+    - conda-forge/conda-forge-repodata-patches-feedstock
+    - conda-forge/conda-forge-status-monitor
+    - conda-forge/conda-forge-webservices
+    - conda-forge/conda-forge.github.io
+    - conda-forge/conda-smithy
+    - conda-forge/conda-smithy-feedstock
+    - conda-forge/core-notes
+    - conda-forge/docker-images
+    - conda-forge/feedstock-outputs
+    - conda-forge/feedstock-tokens
+    - conda-forge/rattler-build-conda-compat
+    - conda-forge/security
+    - conda-forge/staged-recipes
+    - conda-forge/status
   other:
 links: []
 members:
