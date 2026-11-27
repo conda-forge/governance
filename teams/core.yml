@@ -29,6 +29,8 @@ resources:
     - conda-forge/security
     - conda-forge/staged-recipes
     - conda-forge/status
+  orgs:
+    - conda-forge
   other:
 links: []
 members:
