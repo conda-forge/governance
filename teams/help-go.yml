@@ -7,10 +7,12 @@ resources:
   teams:
     - conda-forge/help-go
   repos:
+    - conda-forge/staged-recipes
   other:
 links: []
 members:
   danielnachun:
+  pavelzw:
   sodre:
   xhochy:
 emeritus:
