@@ -7,12 +7,15 @@ resources:
   teams:
     - conda-forge/help-c-cpp
   repos:
+    - conda-forge/staged-recipes
   other:
 links: []
 members:
+  carterbox:
   danielnachun:
   marcelotrevisani:
   saraedum:
   SylvainCorlay:
+  traversaro:
   xhochy:
 emeritus:
