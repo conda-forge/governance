@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: help-riscv64
+description: Support for RISC-V architecture
+charter: dynamic-subteam
+details:
+resources:
+  teams:
+    - conda-forge/help-riscv64
+  repos:
+  other:
+links: []
+members:
+  luhenry:
+  isuruf:
+  bitsk:
+  lijkang:
+  dingcyrus:
+  ZephyrLi-pro:
+  scorbunny-cinderace:
+emeritus:

@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: help-win-arm64
+description: Helpers for win-arm64 issues
+charter: dynamic-subteam
+details:
+resources:
+  repos:
+  teams:
+    - conda-forge/help-win-arm64
+  other:
+links: []
+members:
+  wolfv:
+  baszalmstra:
+  isuruf:
+  finnagin:
+emeritus:
