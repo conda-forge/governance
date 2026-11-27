@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
 name: emeritus-core
-description: Emeritus members of the conda-forge core team
+description: Former conda-forge/core members
 charter: council
 details: See the [Teams & Roles](https://github.com/conda-forge/governance#teams-roles) section of the governance document.
 resources:

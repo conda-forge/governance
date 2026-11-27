@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
 name: arm-arch
-description: Develop and manage ARM architecture support for conda-forge.
+description: Develop and manage ARM architecture support for conda-forge
 charter: dynamic-subteam
 details: |
   # ARM Sub-Team

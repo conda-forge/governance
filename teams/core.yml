@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
 name: core
-description: The conda-forge core team
+description: "The team that keeps the show on the road - be it keeping the conda-forge.github.io repo up to date, or merging new recipes to become feedstocks. Team Discussions: conda-forge/core-notes"
 charter: council
 details: See the [Teams & Roles](https://github.com/conda-forge/governance#teams-roles) section of the governance document.
 resources:

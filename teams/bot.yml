@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
 name: bot
-description: Develop and manage the conda-forge migration bot and all related tooling. Also manages and deploys migrations themselves.
+description: Maintainers of the autotick bot infrastructure
 charter: dynamic-subteam
 details: |
   # Bot Sub-Team

@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
 name: bioconda-recipes
-description: Bioconda-recipes Sub-Team
+description: bioconda team to notify
 charter: unknown
 details:
 resources:
