@@ -5,6 +5,7 @@ repos:
   conda-forge/AnacondaRecipesSync: Archived.
   conda-forge/artifact-validation: Archived.
   conda-forge/automerge-action: Archived.
+  conda-forge/blog: Archived. Replaced by Docusaurus version of conda-forge.github.io
   conda-forge/cold-forge: Archived.
   conda-forge/conda-build-all: Archived.
   conda-forge/conda-forge-anvil: Archived.
@@ -21,7 +22,7 @@ repos:
   conda-forge/test-test: Archived.
   conda-forge/webservices-dispatch-action: Archived.
 teams:
-  conda-forge/blog: Archived. Replaced by Docusaurus version of conda-forge.github.io
   conda-forge/all-members: Literally all members of the org.
+  conda-forge/conda-forge-anvil: Archived.
   conda-forge/quansight-tos-accepted: remnants of the CPU CI server setup experiments
   conda-forge/test-team-team: team for testing conda-smithy handling of separators (display name is Test.team-team)
