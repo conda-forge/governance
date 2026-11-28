@@ -11,6 +11,7 @@ on:
       - teams/**/*.yml
       - teams/**/*.yaml
       - .github/workflows/check-teams.yml
+      - .github/scripts/check_described.py
   schedule:
     - cron: "15 4 * * 1"  # Early monday
   workflow_dispatch:
@@ -47,12 +48,36 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          fetch-depth: 2  # needed for the exhaustive checks filter
       # TODO: Pin to a commit once https://github.com/conda/governance/pull/484 is merged.
       - uses: conda/governance/.github/actions/check-teams@paramterize-orgs # zizmor: ignore[unpinned-uses]
         with:
           organizations: conda-forge
-          # The org-wide checks are skipped: conda-forge has one team and one repo
-          # per feedstock, so they can't be described here (or audited within rate limits).
+          # The next step checks the non-feedstock teams and repos instead.
+          # We don't care about the contents of 'details' that much
           exclude-checks: all-teams-described,all-repos-described,team-details
           tokens-per-organization: |
             {"conda-forge": "${{ steps.app-token.outputs.token }}"}
+      # Listing every team and repo takes a while, so PRs only do it on request
+      - name: Decide whether to run the exhaustive checks
+        id: exhaustive
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          FLAG: exhaustive-checks=on
+        run: |
+          if [[ "$EVENT_NAME" != "pull_request" ]]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          elif git log -1 --format=%B "$HEAD_SHA" | grep -qF -- "$FLAG"; then
+            echo "Found '$FLAG' in the message of $HEAD_SHA"
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::Skipping the checks of all non-feedstock teams and repos. Add '$FLAG' to the last commit message of the PR to run them."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+      # Reuses the pixi installed by the check-teams action above :)
+      - name: Check all non-feedstock teams and repos are described
+        if: steps.exhaustive.outputs.run == 'true'
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: pixi run --script .github/scripts/check_described.py
