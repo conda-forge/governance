@@ -45,6 +45,7 @@ resources:
     - conda-forge/conda-forge-bot
     - conda-forge/conda-forge-bot-data
     - conda-forge/conda-forge-bot-data-migrators
+    - conda-forge/conda-forge-bot-data-node_attrs
     - conda-forge/conda-forge-bot-data-pr_info
     - conda-forge/conda-forge-bot-data-pr_json
     - conda-forge/conda-forge-bot-data-version_pr_info
