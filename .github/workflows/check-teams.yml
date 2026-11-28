@@ -61,6 +61,7 @@ jobs:
       # Listing every team and repo takes a while, so PRs only do it on request
       - name: Decide whether to run the exhaustive checks
         id: exhaustive
+        if: ${{ !cancelled() && steps.app-token.outcome == 'success' }}
         env:
           EVENT_NAME: ${{ github.event_name }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
@@ -77,7 +78,7 @@ jobs:
           fi
       # Reuses the pixi installed by the check-teams action above :)
       - name: Check all non-feedstock teams and repos are described
-        if: steps.exhaustive.outputs.run == 'true'
+        if: ${{ !cancelled() && steps.exhaustive.outputs.run == 'true' }}
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
         run: pixi run --script .github/scripts/check_described.py
