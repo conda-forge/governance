@@ -7,6 +7,8 @@ resources:
   teams:
     - conda-forge/perl-packagers
   repos:
+  repos_in:
+    - conda-forge/*-feedstock
   other:
 links: []
 members:
