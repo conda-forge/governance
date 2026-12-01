@@ -58,10 +58,12 @@ links:
 members:
   beckermr: https://github.com/conda-forge/conda-forge.github.io/pull/944
 emeritus:
-  chrisburr: 
-  isuruf:
+  chrisburr: https://github.com/conda-forge/conda-forge.github.io/pull/1218
+  CJ-Wright: https://github.com/conda-forge/conda-forge.github.io/pull/627
+  isuruf: https://github.com/conda-forge/conda-forge.github.io/pull/1263
   mariusvniekerk: https://github.com/conda-forge/conda-forge.github.io/pull/627
-  ocefpaf: https://github.com/conda-forge/conda-forge.github.io/pull/627
-  soapy1: https://github.com/conda-forge/conda-forge.github.io/pull/944
-  scopatz: https://github.com/conda-forge/conda-forge.github.io/pull/627
   msarahan: https://github.com/conda-forge/conda-forge.github.io/pull/627
+  ocefpaf: https://github.com/conda-forge/conda-forge.github.io/pull/627
+  scopatz: https://github.com/conda-forge/conda-forge.github.io/pull/627
+  soapy1: https://github.com/conda-forge/conda-forge.github.io/pull/944
+  viniciusdc: https://github.com/conda-forge/conda-forge.github.io/pull/1263

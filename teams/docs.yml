@@ -36,7 +36,8 @@ resources:
     - conda-forge/conda-forge-paper
     - conda-forge/conda-forge-status-monitor
   other:
-links: []
+links:
+  - https://github.com/conda-forge/conda-forge.github.io/pull/732
 members:
   croth1: https://github.com/conda-forge/conda-forge.github.io/pull/732
   jaimergp: https://github.com/conda-forge/conda-forge.github.io/pull/1979

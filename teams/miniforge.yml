@@ -20,10 +20,12 @@ resources:
     - conda-forge/miniforge
     - conda-forge/miniforge-images
   other:
-links: []
+links:
+  - https://github.com/conda-forge/conda-forge.github.io/pull/922
 members:
   hmaarrfk: https://github.com/conda-forge/conda-forge.github.io/pull/922
   isuruf: https://github.com/conda-forge/conda-forge.github.io/pull/922
   scopatz: https://github.com/conda-forge/conda-forge.github.io/pull/922
   xhochy:
 emeritus:
+  hadim: https://github.com/conda-forge/conda-forge.github.io/pull/922

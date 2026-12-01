@@ -28,7 +28,8 @@ resources:
   repos:
     - conda-forge/staged-recipes
   other:
-links: []
+links:
+  - https://github.com/conda-forge/conda-forge.github.io/pull/738
 members:
   183amir: https://github.com/conda-forge/conda-forge.github.io/pull/738
   Anthchirp:
