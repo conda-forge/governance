@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
-name: security
+name: systems
 description: The purpose of the security and systems sub-team is to secure and maintain appropriate access to the credentials and services/systems used by conda-forge.
 charter: static-subteam
 details: |
