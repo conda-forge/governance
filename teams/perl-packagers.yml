@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: perl-packagers
+description: ""
+charter: dynamic-subteam
+details:
+resources:
+  teams:
+    - conda-forge/perl-packagers
+  repos:
+  repos_in:
+    - conda-forge/*-feedstock
+  other:
+links: []
+members:
+  xileF1337:
+  cbrueffer:
+  jvolkening:
+  dslarm:
+emeritus:

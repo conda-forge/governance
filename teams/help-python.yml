@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: help-python
+description: Reviewers and troubleshooters of python feedstocks
+charter: dynamic-subteam
+details:
+resources:
+  teams:
+    - conda-forge/help-python
+  repos:
+    - conda-forge/staged-recipes
+  other:
+membership:
+  eligible:
+    - core.yml
+    - staged-recipes.yml
+  on_outdated: warning
+links:
+  - https://github.com/conda-forge/staged-recipes/issues/4729
+members:
+  BastianZim:
+  beenje:
+  chrisburr:
+  danielnachun:
+  dopplershift:
+  isuruf:
+  marcelotrevisani: https://github.com/conda-forge/staged-recipes/issues/4729#issuecomment-397233468
+  mariusvniekerk: https://github.com/conda-forge/staged-recipes/issues/4729#issuecomment-374948079
+  mwcraig: https://github.com/conda-forge/staged-recipes/issues/4729#issuecomment-374945610
+  ocefpaf:
+  saraedum:
+  synapticarbors: https://github.com/conda-forge/staged-recipes/issues/4729#issuecomment-374946248
+emeritus:

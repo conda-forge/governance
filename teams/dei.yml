@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: dei
+description: Develop conda-forge as a diverse community and advocate for actions impacting underrepresented groups in conda-forge.
+charter: dynamic-subteam
+details: |
+  # Diversity and Inclusion Sub-Team
+
+  ## Role
+
+  Develop conda-forge as a diverse community and advocate for
+  actions impacting underrepresented groups in conda-forge.
+
+  ## Responsibility
+
+  One of the core strengths of conda-forge is the diversity of ecosystems it supports.
+  Likewise, fostering and advancing a diverse community of users, maintainers, and infrastructure contributors
+  is an important part of creating and maintaining a vibrant project.
+  The mandate of this subteam is to support and increase the diversity of the conda-forge
+  community at all levels.
+  As such this group can, but is not limited to:
+
+  - provide a place for issues impacting diversity to be heard
+  - advocate for underrepresented groups and bring their issues to the attention of core
+  - run programs to maintain and grow the community's diversity and inclusiveness
+resources:
+  teams:
+    # - conda-forge/dei  # does not exist in gh
+  repos:
+  other:
+links: []
+members:
+  marcelotrevisani: https://github.com/conda-forge/conda-forge.github.io/pull/1187
+  ocefpaf: https://github.com/conda-forge/conda-forge.github.io/pull/1187
+emeritus:

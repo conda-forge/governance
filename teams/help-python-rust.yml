@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: help-python-rust
+description: Reviewers and troubleshooters of python/rust feedstocks
+charter: dynamic-subteam
+details:
+resources:
+  teams:
+    - conda-forge/help-python-rust
+  repos:
+    - conda-forge/staged-recipes
+  other:
+membership:
+  eligible:
+    - core.yml
+    - staged-recipes.yml
+  on_outdated: warning
+links: []
+members:
+  mgorny:
+  travishathaway:
+  eunos-1128:
+  pavelzw:
+emeritus:

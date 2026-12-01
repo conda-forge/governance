@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: help-c-cpp
+description: Reviewers and troubleshooters of C and C++ feedstocks
+charter: dynamic-subteam
+details:
+resources:
+  teams:
+    - conda-forge/help-c-cpp
+  repos:
+    - conda-forge/staged-recipes
+  other:
+membership:
+  eligible:
+    - core.yml
+    - staged-recipes.yml
+  on_outdated: warning
+links:
+  - https://github.com/conda-forge/staged-recipes/issues/4729
+members:
+  carterbox:
+  danielnachun:
+  marcelotrevisani: https://github.com/conda-forge/staged-recipes/issues/4729#issuecomment-397233468
+  saraedum:
+  SylvainCorlay:
+  traversaro:
+  xhochy:
+emeritus:

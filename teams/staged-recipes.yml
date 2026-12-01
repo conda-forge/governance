@@ -1,0 +1,74 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: staged-recipes
+description: Reviewers of staged-recipes
+charter: dynamic-subteam
+details: |
+  # Staging Sub-Team
+
+  ## Role
+
+  Review and merge feedstock candidates in the staged-recipes repository. Help users to create
+  conda-forge compatible recipes.
+
+  ## Responsibility
+
+  Introducing a recipe for most users is the first step of becoming involved with the development of conda-forge.
+  Especially for new maintainers it is crucial to be able to ask questions and receive helpful and constructive feedback.
+
+  The staging team is responsible for:
+
+  - Reviewing and merging pull requests in `conda-forge/staged-recipes`.
+  - Answering questions and giving feedback regarding conda-forge requirements.
+  - Identifying common misconceptions and problems due to unclear documentation.
+  - Help the documentation team maintain clear documentation that simplifies contributing packages.
+  - Assist core in supporting feedstock maintainers when questions/issues arise during recipe maintenance.
+resources:
+  teams:
+    - conda-forge/staged-recipes
+  repos:
+    - conda-forge/staged-recipes
+  other:
+links:
+  - https://github.com/conda-forge/conda-forge.github.io/pull/738
+members:
+  183amir: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  Anthchirp:
+  BastianZim:
+  beenje:
+  bgruening: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  carterbox:
+  chrisburr: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  danielnachun:
+  dopplershift:
+  eunos-1128:
+  goanpeca:
+  Hofer-Julian:
+  isuruf: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  jakirkham: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  johanneskoester: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  marcelotrevisani: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  mariusvniekerk: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  matthewfeickert:
+  mfansler:
+  msarahan: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  mwcraig: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  nehaljwani: https://github.com/conda-forge/conda-forge.github.io/pull/1042
+  npavlovikj:
+  ocefpaf: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  patricksnape: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  pavelzw:
+  pmlandwehr: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  saraedum:
+  scopatz: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  sodre: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  SylvainCorlay: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  synapticarbors: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  tadeu:
+  traversaro:
+  xhochy:
+  zklaus:
+emeritus:
+  beckermr: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  ericdill: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  pelson: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  pkgw: https://github.com/conda-forge/conda-forge.github.io/pull/738

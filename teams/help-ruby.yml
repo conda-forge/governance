@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: help-ruby
+description: Reviewers and troubleshooters of ruby
+charter: dynamic-subteam
+details:
+resources:
+  teams:
+    - conda-forge/help-ruby
+  repos:
+    - conda-forge/staged-recipes
+  other:
+membership:
+  eligible:
+    - core.yml
+    - staged-recipes.yml
+  on_outdated: warning
+links: []
+members:
+  bgruening:
+  sodre:
+  danielnachun:
+emeritus:

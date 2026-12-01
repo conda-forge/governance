@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: help-ppc64le
+description: Help with ppc64le architecture
+charter: dynamic-subteam
+details:
+resources:
+  teams:
+    - conda-forge/help-ppc64le
+  repos:
+  other:
+links: []
+members:
+  jayfurmanek:
+  isuruf:
+emeritus:
