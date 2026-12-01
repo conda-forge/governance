@@ -35,36 +35,40 @@ members:
   Anthchirp:
   BastianZim:
   beenje:
-  bgruening:
+  bgruening: https://github.com/conda-forge/conda-forge.github.io/pull/738
   carterbox:
-  chrisburr:
+  chrisburr: https://github.com/conda-forge/conda-forge.github.io/pull/738
   danielnachun:
   dopplershift:
   eunos-1128:
   goanpeca:
   Hofer-Julian:
-  isuruf:
-  jakirkham:
+  isuruf: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  jakirkham: https://github.com/conda-forge/conda-forge.github.io/pull/738
   johanneskoester: https://github.com/conda-forge/conda-forge.github.io/pull/738
-  marcelotrevisani:
-  mariusvniekerk:
+  marcelotrevisani: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  mariusvniekerk: https://github.com/conda-forge/conda-forge.github.io/pull/738
   matthewfeickert:
   mfansler:
-  msarahan:
-  mwcraig:
+  msarahan: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  mwcraig: https://github.com/conda-forge/conda-forge.github.io/pull/738
   nehaljwani: https://github.com/conda-forge/conda-forge.github.io/pull/1042
   npavlovikj:
-  ocefpaf:
-  patricksnape:
+  ocefpaf: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  patricksnape: https://github.com/conda-forge/conda-forge.github.io/pull/738
   pavelzw:
   pmlandwehr: https://github.com/conda-forge/conda-forge.github.io/pull/738
   saraedum:
-  scopatz:
+  scopatz: https://github.com/conda-forge/conda-forge.github.io/pull/738
   sodre: https://github.com/conda-forge/conda-forge.github.io/pull/738
-  SylvainCorlay:
-  synapticarbors:
+  SylvainCorlay: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  synapticarbors: https://github.com/conda-forge/conda-forge.github.io/pull/738
   tadeu:
   traversaro:
   xhochy:
   zklaus:
 emeritus:
+  beckermr: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  ericdill: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  pelson: https://github.com/conda-forge/conda-forge.github.io/pull/738
+  pkgw: https://github.com/conda-forge/conda-forge.github.io/pull/738
