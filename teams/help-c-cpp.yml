@@ -14,11 +14,12 @@ membership:
     - core.yml
     - staged-recipes.yml
   on_outdated: warning
-links: []
+links:
+  - https://github.com/conda-forge/staged-recipes/issues/4729
 members:
   carterbox:
   danielnachun:
-  marcelotrevisani:
+  marcelotrevisani: https://github.com/conda-forge/staged-recipes/issues/4729#issuecomment-397233468
   saraedum:
   SylvainCorlay:
   traversaro:

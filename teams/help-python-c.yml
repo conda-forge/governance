@@ -14,14 +14,15 @@ membership:
     - core.yml
     - staged-recipes.yml
   on_outdated: warning
-links: []
+links:
+  - https://github.com/conda-forge/staged-recipes/issues/4729
 members:
   carterbox:
   chrisburr:
   danielnachun:
-  mariusvniekerk:
-  mwcraig:
-  synapticarbors:
+  mariusvniekerk: https://github.com/conda-forge/staged-recipes/issues/4729#issuecomment-374948079
+  mwcraig: https://github.com/conda-forge/staged-recipes/issues/4729#issuecomment-374945610
+  synapticarbors: https://github.com/conda-forge/staged-recipes/issues/4729#issuecomment-374946248
   traversaro:
   xhochy:
 emeritus:

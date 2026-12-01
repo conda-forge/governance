@@ -14,9 +14,10 @@ membership:
     - core.yml
     - staged-recipes.yml
   on_outdated: warning
-links: []
+links:
+  - https://github.com/conda-forge/staged-recipes/issues/4729
 members:
-  bgruening:
+  bgruening: https://github.com/conda-forge/staged-recipes/issues/4729#issuecomment-378246723
   cbrueffer:
   daler:
   danielnachun:
