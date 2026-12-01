@@ -44,11 +44,15 @@ resources:
     - conda-forge/infrastructure
     - conda-forge/security
   other:
-links: []
+links:
+  - https://github.com/conda-forge/conda-forge.github.io/pull/1020
+  - https://github.com/conda-forge/cfep/blob/main/cfep-14.md
 membership:
   eligible:
     - core.yml
 members:
-  beckermr:
+  beckermr: https://github.com/conda-forge/conda-forge.github.io/pull/1020
   jaimergp:
 emeritus:
+  CJ-Wright: https://github.com/conda-forge/conda-forge.github.io/pull/1020
+  scopatz: https://github.com/conda-forge/conda-forge.github.io/pull/1020

@@ -53,7 +53,8 @@ resources:
     - conda-forge/feedstocks
     - conda-forge/release
   other:
-links: []
+links:
+  - https://github.com/conda-forge/conda-forge.github.io/pull/627
 members:
   beckermr: https://github.com/conda-forge/conda-forge.github.io/pull/944
 emeritus:
