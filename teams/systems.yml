@@ -35,14 +35,14 @@ details: |
     including but not limited to its systems, credentials, keys, or service accounts.
 resources:
   teams:
-    - conda-forge/security
     - conda-forge/systems
   repos:
-    - conda-forge/channel-notices
-    - conda-forge/conda-forge-feedstock-ops
-    - conda-forge/conda-forge-metadata
-    - conda-forge/infrastructure
-    - conda-forge/security
+    # TODO: Consider adding these
+    # - conda-forge/channel-notices
+    # - conda-forge/conda-forge-feedstock-ops
+    # - conda-forge/conda-forge-metadata
+    # - conda-forge/infrastructure
+    # - conda-forge/security
   other:
 links:
   - https://github.com/conda-forge/conda-forge.github.io/pull/1020
@@ -50,9 +50,8 @@ links:
 membership:
   eligible:
     - core.yml
-members:
-  beckermr: https://github.com/conda-forge/conda-forge.github.io/pull/1020
-  jaimergp:
+members: {}  # FIXME: Currently empty
 emeritus:
   CJ-Wright: https://github.com/conda-forge/conda-forge.github.io/pull/1020
+  beckermr: https://github.com/conda-forge/conda-forge.github.io/pull/1020
   scopatz: https://github.com/conda-forge/conda-forge.github.io/pull/1020

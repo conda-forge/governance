@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
 name: docs
-description: Maintain and improve the documentation. Review, organize and help with documentation related issues.
+description: Maintain and improve the documentation; review, organize and help with documentation related issues.
 charter: dynamic-subteam
 details: |
   # Docs Sub-Team
@@ -29,8 +29,8 @@ details: |
   - Engaging with the community to ensure the effectiveness of the documentation.
 resources:
   teams:
-    - conda-forge/conda-forge-docs
-    - conda-forge/conda-forge-github-io
+    - conda-forge/conda-forge-docs  # TODO: rename to simply 'docs'
+    - conda-forge/conda-forge-github-io  # TODO: remove/split?
   repos:
     - conda-forge/conda-forge.github.io
     - conda-forge/conda-forge-paper
@@ -44,3 +44,7 @@ members:
   loriab: https://github.com/conda-forge/conda-forge.github.io/pull/732
   scopatz: https://github.com/conda-forge/conda-forge.github.io/pull/732
 emeritus:
+  # FIXME: These are part of conda-forge-github-io, which should probably be removed
+  ChrisBarker-NOAA:
+  danielballan:
+  pelson:

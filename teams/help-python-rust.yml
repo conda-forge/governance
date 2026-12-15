@@ -7,7 +7,7 @@ resources:
   teams:
     - conda-forge/help-python-rust
   repos:
-    - conda-forge/staged-recipes
+    # - conda-forge/staged-recipes  # FIXME: no access given
   other:
 membership:
   eligible:

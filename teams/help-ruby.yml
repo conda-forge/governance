@@ -7,7 +7,7 @@ resources:
   teams:
     - conda-forge/help-ruby
   repos:
-    - conda-forge/staged-recipes
+    # - conda-forge/staged-recipes  # FIXME: Add
   other:
 membership:
   eligible:

@@ -40,18 +40,19 @@ resources:
   teams:
     - conda-forge/bot
   repos:
-    - conda-forge/cf-autotick-bot-test-package
-    - conda-forge/cf-autotick-bot-test-package-feedstock
     - conda-forge/conda-forge-bot
     - conda-forge/conda-forge-bot-data
     - conda-forge/conda-forge-bot-data-migrators
-    - conda-forge/conda-forge-bot-data-node_attrs
+    # - conda-forge/conda-forge-bot-data-node_attrs  # FIXME: Missing
     - conda-forge/conda-forge-bot-data-pr_info
     - conda-forge/conda-forge-bot-data-pr_json
     - conda-forge/conda-forge-bot-data-version_pr_info
     - conda-forge/conda-forge-bot-data-versions
-    - conda-forge/feedstocks
-    - conda-forge/release
+    # TODO: Consider adding these too
+    # - conda-forge/cf-autotick-bot-test-package
+    # - conda-forge/cf-autotick-bot-test-package-feedstock
+    # - conda-forge/feedstocks
+    # - conda-forge/release
   other:
 links:
   - https://github.com/conda-forge/conda-forge.github.io/pull/627

@@ -26,3 +26,4 @@ teams:
   conda-forge/conda-forge-anvil: Archived.
   conda-forge/quansight-tos-accepted: remnants of the CPU CI server setup experiments
   conda-forge/test-team-team: team for testing conda-smithy handling of separators (display name is Test.team-team)
+  conda-forge/security: FIXME needs formal creation

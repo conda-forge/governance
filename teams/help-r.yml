@@ -18,10 +18,10 @@ links:
   - https://github.com/conda-forge/staged-recipes/issues/4729
 members:
   bgruening: https://github.com/conda-forge/staged-recipes/issues/4729#issuecomment-378246723
-  cbrueffer:
-  daler:
+  cbrueffer:  # FIXME: Not members of staged-recipes
+  daler:  # FIXME: Not members of staged-recipes
   danielnachun:
-  dbast:
+  dbast:  # FIXME: Not members of staged-recipes
   johanneskoester:
   mfansler:
 emeritus:
