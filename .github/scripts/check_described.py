@@ -9,7 +9,8 @@ Check that the non-feedstock GitHub teams and repositories of the organization a
 the ones mentioned in the team YAML files.
 
 - Teams: `resources.teams` in teams/*.yml (except dissolved teams) and the `teams` keys of
-  teams/__orphaned__.yml. Feedstock teams have a description ending with "contributors!".
+  teams/__orphaned__.yml. Feedstock teams are ignored: their description ends with
+  "contributors!", or match `*-packagers` slugs.
 - Repositories: `resources.repos` in teams/*.yml (except dissolved teams) and the `repos`
   keys of teams/__orphaned__.yml. Feedstock repositories end with "-feedstock"; they are
   ignored on both sides. Temporary private forks for security advisories (`-ghsa-`) too.
@@ -52,6 +53,8 @@ def github_teams(org: str) -> set[str]:
         f"/orgs/{org}/teams",
         '.[] | select((.description // "") | endswith("contributors!") | not) | .slug',
     )
+    # *-packagers teams are self-managed; creation happens via admin-requests
+    teams = {team for team in teams if not teams.endswith("-packagers")}
     if org == "conda-forge":
         teams.add("all-members")
     return teams
