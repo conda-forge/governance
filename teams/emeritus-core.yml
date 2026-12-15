@@ -1,0 +1,111 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: emeritus-core
+description: Former conda-forge/core members
+charter: council
+details: See the [Teams & Roles](https://github.com/conda-forge/governance#teams-roles) section of the governance document.
+resources:
+  teams:
+    - conda-forge/emeritus-core
+  repos:
+  other:
+links: []
+members:
+  CJ-Wright:
+    full_name: Christopher J. 'CJ' Wright
+    email: cjwright4242@gmail.com
+    funder:
+    pronouns:
+    decision:
+      - https://github.com/conda-forge/conda-forge.github.io/pull/598
+      - https://github.com/conda-forge/conda-forge.github.io/pull/834
+      - https://github.com/conda-forge/conda-forge.github.io/pull/846
+      - https://github.com/conda-forge/governance/pull/2
+  djsutherland:
+    full_name: Danica J. Sutherland
+    email: djs@djsutherland.ml
+    funder:
+    pronouns:
+    decision:
+      - https://github.com/conda-forge/conda-forge.github.io/pull/598
+      - https://github.com/conda-forge/conda-forge.github.io/commit/d6d0ab409fa9b174afd76e688aa2ad3d7ce7b081
+  ericdill:
+    full_name: Eric Dill
+    email: mail@ericdill.dev
+    funder:
+    pronouns:
+    decision:
+      - https://github.com/conda-forge/conda-forge.github.io/pull/598
+      - https://github.com/conda-forge/governance/pull/14
+  jjhelmus:
+    full_name: Jonathan J. Helmus
+    email: jjhelmus@gmail.com
+    funder:
+    pronouns:
+    decision:
+      - https://github.com/conda-forge/conda-forge.github.io/pull/598
+      - https://github.com/conda-forge/conda-forge.github.io/pull/1173
+  marcelotrevisani:
+    full_name: Marcelo Duarte Trevisani
+    email: marceloduartetrevisani@gmail.com
+    funder:
+    pronouns:
+    decision:
+      - https://github.com/conda-forge/conda-forge.github.io/pull/1071
+      - https://github.com/conda-forge/governance/pull/12
+  mbargull:
+    full_name: Marcel Bargull
+    email: marcel.bargull@udo.edu
+    funder:
+    pronouns:
+    decision:
+      - https://github.com/conda-forge/conda-forge.github.io/pull/598
+      - https://github.com/conda-forge/governance/pull/20
+  msarahan:
+    full_name: Michael Sarahan
+    email: msarahan@gmail.com
+    funder:
+    pronouns:
+    decision:
+      - https://github.com/conda-forge/conda-forge.github.io/pull/598
+      - https://github.com/conda-forge/conda-forge.github.io/pull/1233
+  patricksnape:
+    full_name: Patrick Snape
+    email: patricksnape@gmail.com
+    funder:
+    pronouns:
+    decision:
+      - https://github.com/conda-forge/conda-forge.github.io/pull/598
+      - https://github.com/conda-forge/conda-forge.github.io/pull/801
+  pelson:
+    full_name: Phil Elson
+    email: pelson.pub@gmail.com
+    funder:
+    pronouns:
+    decision:
+      - https://github.com/conda-forge/conda-forge.github.io/pull/598
+      - https://github.com/conda-forge/conda-forge.github.io/pull/801
+  pkgw:
+    full_name: Peter K. G. Williams
+    email: peter@newton.cx
+    funder:
+    pronouns:
+    decision:
+      - https://github.com/conda-forge/conda-forge.github.io/pull/777
+      - https://github.com/conda-forge/conda-forge.github.io/pull/2399
+  scopatz:
+    full_name: Anthony Scopatz
+    email: scopatz@gmail.com
+    funder:
+    pronouns:
+    decision:
+      - https://github.com/conda-forge/conda-forge.github.io/pull/598
+      - https://github.com/conda-forge/conda-forge.github.io/pull/1167
+  viniciusdc:
+    full_name: Vinicius Douglas Cerutti
+    email: vinicius.douglas.cerutti9@gmail.com
+    funder:
+    pronouns:
+    decision:
+      - https://github.com/conda-forge/conda-forge.github.io/commit/b2113fc68c0ccf5682a1c5a7d39921aa9698ac6b
+      - https://github.com/conda-forge/governance/pull/2
+emeritus:

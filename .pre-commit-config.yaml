@@ -1,11 +1,16 @@
 repos:
-  - repo: local
+  - repo: https://github.com/python-jsonschema/check-jsonschema
+    rev: 0.39.0
     hooks:
-      - id: sort-csv
-        name: Sort teams/*.csv
-        entry: scripts/sort_csv.py
-        language: python
-        types: [text]
-        files: teams/.*\.csv
+      - id: check-jsonschema
+        name: Validate teams/*.yml
+        files: ^teams/.*\.ya?ml$
+        exclude: ^teams/__\S+__\.ya?ml$
+        # TODO: Point to main (or a commit) once https://github.com/conda/governance/pull/484 is merged.
+        args:
+          - --schemafile
+          - https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
 ci:
   autofix_prs: false
+  # The schema is fetched over the network; the CI workflow validates the files instead.
+  skip: [check-jsonschema]

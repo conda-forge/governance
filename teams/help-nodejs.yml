@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: help-nodejs
+description: reviewers and troubleshooters of nodejs feedstocks
+charter: dynamic-subteam
+details:
+resources:
+  teams:
+    - conda-forge/help-nodejs
+  repos:
+    - conda-forge/staged-recipes
+  other:
+membership:
+  eligible:
+    - core.yml
+    - staged-recipes.yml
+  on_outdated: warning
+links:
+  - https://github.com/conda-forge/staged-recipes/issues/4729
+members:
+  danielnachun:
+  xhochy:
+emeritus:

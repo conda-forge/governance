@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: help-cdts
+description: Reviewers, maintainers, and troubleshooters of conda CDTs
+charter: dynamic-subteam
+details:
+resources:
+  teams:
+    - conda-forge/help-cdts
+  repos:
+    - conda-forge/cdt-builds
+    - conda-forge/staged-recipes
+  other:
+membership:
+  eligible:
+    - core.yml
+    - staged-recipes.yml
+  on_outdated: warning
+links: []
+members:
+  scopatz:
+emeritus:

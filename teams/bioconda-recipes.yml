@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: bioconda-recipes
+description: bioconda team to notify
+charter: unknown
+details:
+resources:
+  teams:
+    - conda-forge/bioconda-recipes
+  repos:
+  other:
+links: []
+members:
+  bgruening:
+  daler:
+  druvus:
+  johanneskoester:
+  mbargull:
+  mfansler:
+emeritus:

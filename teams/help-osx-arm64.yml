@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/conda/governance/paramterize-orgs/teams/teams.schema.json
+name: help-osx-arm64
+description: Team to help with issues on Apple Silicon
+charter: dynamic-subteam
+details:
+resources:
+  teams:
+    - conda-forge/help-osx-arm64
+  repos:
+  other:
+links: []
+members:
+  xhochy:
+  erykoff:
+  chrisburr:
+  isuruf:
+  danielnachun:
+emeritus:

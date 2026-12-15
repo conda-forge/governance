@@ -49,8 +49,8 @@ Here are defined the primary teams participating in conda-forge activities.
   (e.g. taking a sabbatical or long vacation). Emeritus core members can still
   vote and move back to active core anytime. Emeritus votes are used to count
   towards quorum but the quorum size is computed from the size of the active
-  core group. The `core.csv` and `emeritus.csv` lists must be updated when
-  a change in the status of a member occurs.
+  core group. The `teams/core.yml` and `teams/emeritus-core.yml` files must be
+  updated when a change in the status of a member occurs.
 
 ## Sub-Teams
 
@@ -74,6 +74,12 @@ Sub-teams have a charter that is either *dynamic* or *static*.
 
 All sub-teams must adhere to the governance, policies, and procedures of
 conda-forge at all times.
+
+Each team (including core and emeritus-core) is described in a `teams/<name>.yml` file
+that follows the [team schema](https://github.com/conda/governance/blob/main/teams/teams.schema.json)
+shared with the conda organization. These files list the members, charter, role and
+responsibilities of each team, and are checked periodically against the corresponding
+GitHub teams.
 
 ## Voting
 
@@ -103,8 +109,8 @@ and [the Helios voting system](https://vote.heliosvoting.org/), but are
 open to any secure, anonymous system.) The email capability of your chosen
 voting platform should be used for sending voting invitations and reminders,
 and you should use the email list from
-[https://github.com/conda-forge/governance/blob/main/teams/core.csv](https://github.com/conda-forge/governance/blob/main/teams/core.csv)
-and [https://github.com/conda-forge/governance/blob/main/teams/emeritus.csv](https://github.com/conda-forge/governance/blob/main/teams/emeritus.csv)
+[https://github.com/conda-forge/governance/blob/main/teams/core.yml](https://github.com/conda-forge/governance/blob/main/teams/core.yml)
+and [https://github.com/conda-forge/governance/blob/main/teams/emeritus-core.yml](https://github.com/conda-forge/governance/blob/main/teams/emeritus-core.yml)
 as the authoritative list of emails to use.
 
 The default voting period is 1 week (7 days). This may be modified at
