@@ -30,11 +30,11 @@ details: |
 resources:
   teams:
     - conda-forge/conda-forge-docs  # TODO: rename to simply 'docs'
-    - conda-forge/conda-forge-github-io  # TODO: remove/split?
   repos:
     - conda-forge/conda-forge.github.io
-    - conda-forge/conda-forge-paper
-    - conda-forge/conda-forge-status-monitor
+    # TODO: Consider adding these
+    # - conda-forge/conda-forge-paper
+    # - conda-forge/conda-forge-status-monitor
   other:
 links:
   - https://github.com/conda-forge/conda-forge.github.io/pull/732

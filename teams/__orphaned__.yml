@@ -24,6 +24,7 @@ repos:
 teams:
   conda-forge/all-members: Literally all members of the org.
   conda-forge/conda-forge-anvil: Archived.
-  conda-forge/quansight-tos-accepted: remnants of the CPU CI server setup experiments
+  conda-forge/quansight-tos-accepted: FIXME remnants of the CPU CI server setup experiments. Remove?
   conda-forge/test-team-team: team for testing conda-smithy handling of separators (display name is Test.team-team)
   conda-forge/security: FIXME needs formal creation
+  conda-forge/conda-forge-github-io: FIXME Undocumented. Overlaps with conda-forge-docs. Suggest to remove.
